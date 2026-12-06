@@ -24,7 +24,7 @@ pip install piccolo_admin
 
 ## الكلمات اللي بتضيفها
 
-**72 عنصراً عربياً** (الدوال: 67، الثوابت: 5).
+**71 عنصراً عربياً** (الدوال: 66، الثوابت: 5).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -71,7 +71,6 @@ pip install piccolo_admin
 | `ي_2_ي_باجيس_يديت_رو_باج_افتح_أسقط_دون_مينو` | `e2e.pages.EditRowPage.open_drop_down_menu` | دالة |
 | `ي_2_ي_باجيس_يديت_رو_باج_ريسيت` | `e2e.pages.EditRowPage.reset` | دالة |
 | `ي_2_ي_باجيس_يديت_رو_باج_ساف` | `e2e.pages.EditRowPage.save` | دالة |
-| `ي_2_ي_تيست_أضف_رو_تيست_أضف_رو` | `e2e.test_add_row.test_add_row` | دالة |
 | `ي_2_ي_تيست_اري_كولومنس_تيست_أضف_اري_كولومنس` | `e2e.test_array_columns.test_add_array_columns` | دالة |
 | `ي_2_ي_تيست_اري_كولومنس_تيست_اري_فارتشار_فاليداتيون` | `e2e.test_array_columns.test_array_varchar_validation` | دالة |
 | `ي_2_ي_تيست_اري_كولومنس_تيست_اري_يميل_فاليداتيون` | `e2e.test_array_columns.test_array_email_validation` | دالة |
