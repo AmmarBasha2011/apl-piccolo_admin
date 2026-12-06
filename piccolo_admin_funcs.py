@@ -52,7 +52,6 @@ PICCOLO_ADMIN_FUNCS = {
     "ي_2_ي_باجيس_يديت_رو_باج_افتح_أسقط_دون_مينو": "e2e.pages.EditRowPage.open_drop_down_menu",
     "ي_2_ي_باجيس_يديت_رو_باج_ريسيت": "e2e.pages.EditRowPage.reset",
     "ي_2_ي_باجيس_يديت_رو_باج_ساف": "e2e.pages.EditRowPage.save",
-    "ي_2_ي_تيست_أضف_رو_تيست_أضف_رو": "e2e.test_add_row.test_add_row",
     "ي_2_ي_تيست_اري_كولومنس_تيست_أضف_اري_كولومنس": "e2e.test_array_columns.test_add_array_columns",
     "ي_2_ي_تيست_اري_كولومنس_تيست_اري_فارتشار_فاليداتيون": "e2e.test_array_columns.test_array_varchar_validation",
     "ي_2_ي_تيست_اري_كولومنس_تيست_اري_يميل_فاليداتيون": "e2e.test_array_columns.test_array_email_validation",
@@ -86,7 +85,7 @@ PICCOLO_ADMIN_CONSTS = {
     "ي_2_ي_تيست_فورمس_BASE_URL": "e2e.test_forms.BASE_URL",
 }
 
-IMPORT_MODULES = ['e2e', 'e2e.pages', 'e2e.test_add_row', 'e2e.test_array_columns', 'e2e.test_choices', 'e2e.test_codegen', 'e2e.test_constraints', 'e2e.test_csv_download', 'e2e.test_date_time_columns', 'e2e.test_file_upload', 'e2e.test_forms', 'e2e.test_logout', 'e2e.test_match', 'e2e.test_null_columns', 'e2e.test_operator', 'e2e.test_sort_columns']
+IMPORT_MODULES = ["e2e", "e2e.pages", "e2e.test_array_columns", "e2e.test_choices", "e2e.test_codegen", "e2e.test_constraints", "e2e.test_csv_download", "e2e.test_date_time_columns", "e2e.test_file_upload", "e2e.test_forms", "e2e.test_logout", "e2e.test_match", "e2e.test_null_columns", "e2e.test_operator", "e2e.test_sort_columns"]
 IMPORT_CHECK = r"(?<![\w.])(?:e2e)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
