@@ -1,20 +1,20 @@
 {
-  "name": "piccolo_admin",
-  "package": "piccolo_admin",
-  "version": "1.0.0",
-  "title": "مكتبة piccolo_admin — مكتبة e2e للغة APL للغة APL",
-  "description": "مكتبة e2e للغة APL. كلمات عربية للغة APL تلف حزمة e2e.",
-  "entry": "piccolo_admin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "piccolo_admin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "piccolo_admin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-piccolo_admin"
+ "name": "piccolo_admin",
+ "package": "piccolo_admin",
+ "version": "1.0.0",
+ "title": "مكتبة piccolo_admin للغة APL",
+ "description": "مكتبة e2e للغة APL. كلمات عربية للغة APL تلف حزمة e2e.",
+ "entry": "piccolo_admin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "piccolo_admin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "piccolo_admin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-piccolo_admin"
 }
