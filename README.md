@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة piccolo_admin للغة APL
 
 مكتبة e2e للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `e2e`.
